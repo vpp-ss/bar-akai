@@ -108,6 +108,36 @@ img {
     font-size: 24px;
   }
 }
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .menu-button {
+        display: block;
+    }
+
+    #nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        background: #111;
+        padding: 20px;
+        gap: 20px;
+        z-index: 100;
+    }
+
+    #nav-menu.open {
+        display: flex;
+    }
+}
 </style>
 
 
@@ -118,6 +148,9 @@ img {
 <header>
     <div class="logo">BAR 紅い</div>
     <nav>
+        <button class="menu-button" onclick="toggleMenu()">
+    ☰
+</button>
         <a href="#about">ABOUT</a>
         <a href="#menu">MENU</a>
         <a href="#access">ACCESS</a>
@@ -181,5 +214,10 @@ img {
     © 2023 BAR 紅い
 </footer>
 
+<script>
+function toggleMenu() {
+    document.getElementById("nav-menu").classList.toggle("open");
+}
+</script>
 </body>
 </html>
