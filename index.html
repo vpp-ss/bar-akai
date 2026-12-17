@@ -21,7 +21,7 @@ body {
 }
 
 header {
-    padding: 25px 8%;
+    padding: 23px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -154,6 +154,18 @@ img {
         background-size: 80% auto;
     }
 }
+.instagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.instagram img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
 </style>
 
 
@@ -235,5 +247,14 @@ function toggleMenu() {
     document.getElementById("nav-menu").classList.toggle("open");
 }
 </script>
+
+
+<div class="instagram">
+    <a href="https://www.instagram.com/bar_akai_nishiogi/" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+    </a>
+</div>
+
+
 </body>
 </html>
